@@ -9,7 +9,7 @@ We hope you find this guide enjoyable and that it proves valuable on your KCSA j
 
 **Domains & Competencies**<br />
 
-- **Overview of Cloud Native Security - 14%**
+- **Overview of Cloud Native Security - 14%**<br />
 
 [The 4Cs of Cloud Native Security](https://kubernetes.io/docs/concepts/security/overview/#:~:text=The%204C's%20of%20Cloud%20Native%20security%20are%20Cloud%2C%20Clusters%2C%20Containers,practice%20for%20securing%20software%20systems.)<br />
 [Cloud Provider and Infrastructure Security](https://kubernetes.io/docs/concepts/security/overview/#cloud)<br />
@@ -22,7 +22,7 @@ Additional References:<br />
 https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html<br />
 https://docs.docker.com/develop/security-best-practices/<br />
 
-- **Kubernetes Cluster Component Security - 22%**
+- **Kubernetes Cluster Component Security - 22%**<br />
 
 [API Server](https://kubernetes.io/docs/concepts/security/controlling-access/)<br />
 [Controller Manager](https://kubernetes.io/docs/concepts/architecture/)<br />
@@ -41,7 +41,7 @@ https://kubernetes.io/docs/reference/command-line-tools-reference/<br />
 https://kubernetes.io/docs/reference/scheduling/<br />
 https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/<br />
 
-Kubernetes Security Fundamentals - 22%
+- **Kubernetes Security Fundamentals - 22%**<br />
 
 [Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)<br />
 [Pod Security Admissions](https://kubernetes.io/docs/concepts/security/pod-security-admission/)<br />
@@ -56,7 +56,7 @@ Additional References:<br />
 https://kubernetes.io/docs/concepts/security/<br />
 
 
-- **Kubernetes Threat Model - 16%** (_References below_)
+- **Kubernetes Threat Model - 16%** (_References below_)<br />
 
 Kubernetes Trust Boundaries and Data Flow<br />
 Persistence<br />
@@ -75,7 +75,7 @@ https://kubernetes.io/docs/concepts/security/rbac-good-practices/<br />
 https://kubernetes.io/docs/tasks/administer-cluster/securing-a-cluster/<br />
 
 
-- **Platform Security - 16%**
+- **Platform Security - 16%**<br />
 
 
 [Supply Chain Security](https://www.cncf.io/blog/2022/04/12/a-map-for-kubernetes-supply-chain-security/)<br />
@@ -91,7 +91,7 @@ Additional References:<br />
 
 
 
-- **Compliance and Security Frameworks - 10%**
+- **Compliance and Security Frameworks - 10%**<br />
 
 
 [Compliance Frameworks](https://www.aquasec.com/cloud-native-academy/kubernetes-in-production/kubernetes-security-best-practices-10-steps-to-securing-k8s/)<br />
